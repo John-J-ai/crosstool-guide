@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CrossTool · 工具清单（2026-12 核对版）</title>
+<style>
+:root{--bg:#0f1420;--card:#1a2233;--line:#2a354a;--txt:#e8eef8;--sub:#9fb0c8;--accent:#4da3ff;--warn:#ff6b6b;--ok:#54d6a0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:860px;margin:auto;padding:48px 20px 80px}
+h1{font-size:32px;margin:0 0 8px}
+.meta{color:var(--sub);font-size:14px;margin-bottom:36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px;margin-bottom:22px}
+h2{font-size:21px;margin:0 0 16px;color:var(--accent)}
+ul{margin:0;padding-left:20px}
+li{margin:8px 0}
+.k{color:var(--warn);font-weight:600}
+.g{color:var(--ok);font-weight:600}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left}
+th{color:var(--sub);font-weight:500}
+a{color:var(--accent);text-decoration:none;word-break:break-all}
+a:hover{text-decoration:underline}
+.foot{color:var(--sub);font-size:13px;margin-top:34px;padding-top:18px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>CrossTool · 工具清单</h1>
+<div class="meta">2026-12 核对版 · 只写能落地的结论 · 价格与权益以官网实时页面为准</div>
+
+<div class="card">
+<h2>一、学生免费工具</h2>
+<ul>
+<li><a href="https://education.github.com/">GitHub Education</a> 验证通过后：<b>Copilot Student 免费</b>（补全不限量，每月约 200 AI Credits），另送 GitHub Pro、3000 分钟 Actions、约 180 小时 Codespaces。</li>
+<li><a href="https://www.jetbrains.com/community/education/">JetBrains</a> 全套 Ultimate / Professional 免费，按年续期。</li>
+<li>Figma / Notion 教育版免费。</li>
+<li>Perplexity 学生约 $10/月，不是免费但半价。</li>
+</ul>
+<p><span class="k">两个坑：</span>DigitalOcean 已退出 GitHub Student Developer Pack，网上那些「$200 云额度」攻略是旧的；Vercel、Cloudflare 也陆续退出。学生认证被拒，多半是 GitHub 账号姓名和证件不一致，先把 Profile 改成全名再提交。</p>
+</div>
+
+<div class="card">
+<h2>二、VPS 按小时计费</h2>
+<ul>
+<li><a href="https://www.vultr.com/">Vultr</a> $5/月常规型约 <b>$0.007/小时</b>，测 3 小时约 $0.02。</li>
+<li><span class="k">点 Stop 只是关机</span>，实例仍占 IP 和磁盘，账单继续走；<span class="g">只有 Destroy 才真正停费</span>。</li>
+<li>单实例每月最多计 672 小时，账单不会超过月价，但不会主动提醒。</li>
+<li>官方写明服务不退款，销毁只是停止继续扣钱，已用掉的时间不退。</li>
+</ul>
+<p><b>做法：</b>充 $10–20，开最低档，测完当天销毁，同时开 Billing Alert。删之前先做快照。</p>
+</div>
+
+<div class="card">
+<h2>三、主机退款规则</h2>
+<ul>
+<li><a href="https://www.hostinger.com/">Hostinger</a> 30 天保证覆盖主机、云主机、KVM VPS，连续费订单也能申请。</li>
+<li>但送的免费域名会被扣注册费；VPS 退款有 180 天冷却；加密货币订单不退；域名续费/转移/赎回不退。</li>
+<li><span class="k">不要直接信用卡拒付（chargeback）</span>，官方写明可能导致封号和数据丢失。</li>
+</ul>
+<table>
+<tr><th>能退</th><th>不能退 / 会缩水</th></tr>
+<tr><td>主机、云主机、KVM VPS（30 天内）</td><td>免费域名被扣注册费</td></tr>
+<tr><td>连续费订单可申请</td><td>VPS 180 天冷却期内二次退款</td></tr>
+<tr><td>支付宝 / PayPal / 信用卡原路退回</td><td>加密货币订单</td></tr>
+<tr><td></td><td>域名续费 / 转移 / 赎回</td></tr>
+</table>
+</div>
+
+<div class="foot">
+本清单为信息整理，部分推荐链接可能为联盟链接；价格与权益以官网实时页面为准。核对日期：2026-12-02。
+</div>
+</div>
+</body>
+</html>
